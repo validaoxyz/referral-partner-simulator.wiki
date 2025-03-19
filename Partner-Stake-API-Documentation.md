@@ -59,7 +59,7 @@
   - Chain doesn't support transaction persistence (for example Cosmos chains)
   - Referral code doesn't match any referrer
 - 405 Method Not Allowed: When using any HTTP method other than POST
-- 401 Unauthorized: When the API key is missing or invalid
+- 403 Forbidden: When the API key is missing or invalid
 
 
 ## Example Requests
