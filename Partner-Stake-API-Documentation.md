@@ -21,7 +21,7 @@
 
 
 ## Query Parameters
-- `referralCode`: The referral code associated with the staking transaction (required)
+- `ref`: The referral code associated with the staking transaction (required)
 
 
 ## Request Body
@@ -71,7 +71,7 @@
 #### Using cURL
 ```bash
 curl -X POST \
-  'https://app.validao.xyz/api/partner/stake?referralCode=ABC123' \
+  'https://app.validao.xyz/api/partner/stake?ref=ABC123' \
   -H 'X-API-KEY: YOUR_API_KEY' \
   -H 'Content-Type: application/json' \
   -d '{
@@ -89,7 +89,7 @@ const data = {
   transactionId: "TX123"
 };
 
-fetch('https://app.validao.xyz/api/partner/stake?referralCode=ABC123', {
+fetch('https://app.validao.xyz/api/partner/stake?ref=ABC123', {
   method: 'POST',
   headers: {
     'X-API-KEY': 'YOUR_API_KEY',
@@ -108,7 +108,7 @@ fetch('https://app.validao.xyz/api/partner/stake?referralCode=ABC123', {
 #### Using cURL
 ```bash
 curl -X POST \
-  'https://theteststakingapp.validao.xyz/api/partner/stake?referralCode=ABC123' \
+  'https://theteststakingapp.validao.xyz/api/partner/stake?ref=ABC123' \
   -H 'X-API-KEY: YOUR_API_KEY' \
   -H 'Content-Type: application/json' \
   -d '{
@@ -129,7 +129,7 @@ const data = {
   transactionId: "TX123"
 };
 
-fetch('https://theteststakingapp.validao.xyz/api/partner/stake?referralCode=ABC123', {
+fetch('https://theteststakingapp.validao.xyz/api/partner/stake?ref=ABC123', {
   method: 'POST',
   headers: {
     'X-API-KEY': 'YOUR_API_KEY',
