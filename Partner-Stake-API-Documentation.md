@@ -72,7 +72,7 @@
 ```bash
 curl -X POST \
   'https://app.validao.xyz/api/partner/stake?referralCode=ABC123' \
-  -H 'Authorization: YOUR_API_KEY' \
+  -H 'X-API-KEY: YOUR_API_KEY' \
   -H 'Content-Type: application/json' \
   -d '{
     "chainId": "hyperliquid",
@@ -92,7 +92,7 @@ const data = {
 fetch('https://app.validao.xyz/api/partner/stake?referralCode=ABC123', {
   method: 'POST',
   headers: {
-    'Authorization': 'YOUR_API_KEY',
+    'X-API-KEY': 'YOUR_API_KEY',
     'Content-Type': 'application/json'
   },
   body: JSON.stringify(data)
@@ -109,7 +109,7 @@ fetch('https://app.validao.xyz/api/partner/stake?referralCode=ABC123', {
 ```bash
 curl -X POST \
   'https://theteststakingapp.validao.xyz/api/partner/stake?referralCode=ABC123' \
-  -H 'Authorization: YOUR_API_KEY' \
+  -H 'X-API-KEY: YOUR_API_KEY' \
   -H 'Content-Type: application/json' \
   -d '{
     "chainId": "hyperliquid",
@@ -132,7 +132,7 @@ const data = {
 fetch('https://theteststakingapp.validao.xyz/api/partner/stake?referralCode=ABC123', {
   method: 'POST',
   headers: {
-    'Authorization': 'YOUR_API_KEY',
+    'X-API-KEY': 'YOUR_API_KEY',
     'Content-Type': 'application/json'
   },
   body: JSON.stringify(data)
