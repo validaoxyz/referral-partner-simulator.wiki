@@ -17,7 +17,7 @@
 
 ## Headers
 
-- `Authorization`: Partner API key (required)
+- `X-API-KEY`: Partner API key (required)
 
 
 ## Query Parameters
